@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "google-drive-mcp-server": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["c:/git/projects/drive-mcp-connect/build/index.js"]
+    }
+  }
+}
